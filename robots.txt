@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://silaylarkaraman.github.io/sitemap.xml
