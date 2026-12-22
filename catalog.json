@@ -1,0 +1,428 @@
+[
+  {
+    "slug": "sobalar",
+    "name": "Soba Çeşitleri",
+    "short": "soba",
+    "desc": "Isınma ihtiyacınıza uygun soba seçenekleri.",
+    "groups": "isinma ev isletme",
+    "photo": "a-7",
+    "intro": "Mağazamızdaki güncel soba çeşitleri, ölçüler ve ürün özellikleri için bize ulaşabilirsiniz.",
+    "items": [
+      [
+        "Soba çeşitleri",
+        "Kullanım alanınıza göre hangi modellerin bulunabildiğini sorun."
+      ],
+      [
+        "Soba için parça ve aksesuarlar",
+        "İhtiyaç duyduğunuz parçanın bulunup bulunmadığını öğrenin."
+      ]
+    ],
+    "tip": "Isıtılacak alanı ve aradığınız soba türünü belirterek güncel stok, ölçü ve fiyat bilgisi isteyin.",
+    "service": false
+  },
+  {
+    "slug": "cay-makineleri",
+    "name": "Çay Makineleri",
+    "short": "çay makinesi",
+    "desc": "Ev ve ofis kullanımı için çay makineleri.",
+    "groups": "cay ev",
+    "photo": "a-0",
+    "intro": "Günlük çay keyfi için ihtiyacınıza uygun elektrikli çay makinesi seçeneklerini sorun.",
+    "items": [
+      [
+        "Ev tipi çay makineleri",
+        "Günlük ev kullanımı için model ve kapasite seçenekleri."
+      ],
+      [
+        "Ofis tipi çay makineleri",
+        "Düzenli kullanım için uygun seçenekler hakkında bilgi alın."
+      ],
+      [
+        "Çay makinesi tamiri",
+        "Cihazınızın marka ve modelini paylaşarak servis ve parça desteğini sorun."
+      ]
+    ],
+    "tip": "İstediğiniz kapasiteyi ve varsa tercih ettiğiniz marka/modeli bize yazın.",
+    "service": true
+  },
+  {
+    "slug": "tost-makineleri",
+    "name": "Tost Makineleri",
+    "short": "tost makinesi",
+    "desc": "Ev ve profesyonel kullanım için tost makineleri.",
+    "groups": "pisirme ev isletme",
+    "photo": "a-3",
+    "intro": "Ev mutfağınız ya da işletmeniz için tost makinelerinin güncel model seçeneklerini sorun.",
+    "items": [
+      [
+        "Ev tipi tost makineleri",
+        "Günlük kullanım için ölçü ve model seçenekleri."
+      ],
+      [
+        "İşletme tipi tost makineleri",
+        "Servis yoğunluğu ve pişirme yüzeyi ihtiyacına göre bilgi alın."
+      ],
+      [
+        "Tost makinesi tamiri",
+        "Arızalı cihazınızı marka ve model bilgisiyle değerlendirelim."
+      ]
+    ],
+    "tip": "Ev ya da işletme kullanımını, istediğiniz boyutu ve günlük hazırlık miktarını paylaşın.",
+    "service": true
+  },
+  {
+    "slug": "kiyma-makineleri",
+    "name": "Kıyma Makineleri",
+    "short": "kıyma makinesi",
+    "desc": "Kıyma hazırlama makineleri ve uygun parçalar.",
+    "groups": "hazirlama ev isletme",
+    "photo": "a-4",
+    "intro": "Evde dönemlik hazırlık yapanlar ve işletmeler için kıyma makineleri hakkında satış ve tamir desteği.",
+    "items": [
+      [
+        "Kıyma makinesi çeşitleri",
+        "İşleyeceğiniz miktara ve kullanım sıklığına göre seçenekleri sorun."
+      ],
+      [
+        "Kıyma makinesi parçaları",
+        "Bıçak, delikli ayna ve diğer parçaların uygunluğunu cihazınıza göre sorun."
+      ],
+      [
+        "Kıyma makinesi tamiri",
+        "Cihaz etiketi ve arıza bilgisiyle servis desteği alın."
+      ]
+    ],
+    "tip": "İhtiyacınızı veya mevcut makinenizin marka/modelini ve etiket fotoğrafını gönderin.",
+    "service": true
+  },
+  {
+    "slug": "hamur-makineleri",
+    "name": "Hamur Makineleri",
+    "short": "hamur makinesi",
+    "desc": "Hamur yoğurma ve hazırlama makineleri.",
+    "groups": "hazirlama ev isletme",
+    "photo": "a-5",
+    "intro": "Evdeki hazırlıklardan düzenli üretim yapılan profesyonel mutfaklara kadar hamur makineleri için seçenekleri değerlendirelim.",
+    "items": [
+      [
+        "Hamur yoğurma makineleri",
+        "Yoğuracağınız hamur miktarı ve kullanım sıklığına göre seçenekleri sorun."
+      ],
+      [
+        "İşletme tipi makineler",
+        "Kapasite, ölçü ve üretim ihtiyacınıza göre bilgi alın."
+      ]
+    ],
+    "tip": "Günlük üretim miktarınızı, kullanım alanınızı ve kapasite ihtiyacınızı yazın.",
+    "service": false
+  },
+  {
+    "slug": "cay-kazanlari",
+    "name": "Çay Kazanları",
+    "short": "çay kazanı",
+    "desc": "Çay ocakları ve iş yerleri için kazan çeşitleri.",
+    "groups": "cay isletme",
+    "photo": "a-1",
+    "intro": "Çay ocağı, kafe, lokanta veya işletmenizin çay servisi ihtiyacı için çay kazanlarını değerlendirelim.",
+    "items": [
+      [
+        "Çay kazanları",
+        "Kapasite ve bardak sayısı ihtiyacınıza göre model seçeneklerini sorun."
+      ],
+      [
+        "Çay otomatları",
+        "Yoğun sıcak içecek servisi için uygun seçenekleri değerlendirin."
+      ],
+      [
+        "Kazan yedek parçaları",
+        "Musluk ve diğer parçalar için model uyumluluğunu sorun."
+      ]
+    ],
+    "tip": "Günlük çay servisi adedini, tezgâh alanını ve istediğiniz kazan kapasitesini paylaşın.",
+    "service": true
+  },
+  {
+    "slug": "semaverler",
+    "name": "Semaverler",
+    "short": "semaver",
+    "desc": "Ev ve iş yeri için semaver seçenekleri.",
+    "groups": "cay ev isletme",
+    "photo": "a-2",
+    "intro": "Semaver çeşitleri ve kullanım ihtiyacınıza uygun ürün seçimi hakkında mağazamızdan bilgi alabilirsiniz.",
+    "items": [
+      [
+        "Semaver çeşitleri",
+        "Kullanım alanınıza göre güncel model ve kapasite seçeneklerini sorun."
+      ],
+      [
+        "Semaver parçaları",
+        "Mevcut semaveriniz için uygun musluk ve bağlantı parçaları hakkında bilgi alın."
+      ]
+    ],
+    "tip": "Kullanım alanı, kapasite ve varsa tercih ettiğiniz malzemeyi bize iletin.",
+    "service": true
+  },
+  {
+    "slug": "salca-makineleri",
+    "name": "Salça Makineleri",
+    "short": "salça makinesi",
+    "desc": "Mevsimlik gıda hazırlığı için salça makineleri.",
+    "groups": "hazirlama ev isletme",
+    "photo": "a-6",
+    "intro": "Domates ve benzeri gıdaların dönemlik hazırlanması için salça makinelerinin model seçeneklerini sorun.",
+    "items": [
+      [
+        "Salça makineleri",
+        "İşleme miktarı ve kullanım sıklığına göre seçenekleri değerlendirelim."
+      ],
+      [
+        "Makine parça ve aksesuarları",
+        "Mevcut makinenizin marka/modeliyle parça uygunluğunu sorun."
+      ]
+    ],
+    "tip": "Hazırlayacağınız yaklaşık ürün miktarını ve makine ihtiyacınızı belirtin.",
+    "service": false
+  },
+  {
+    "slug": "mangallar",
+    "name": "Mangallar",
+    "short": "mangal",
+    "desc": "Açık alan kullanımı için mangal çeşitleri.",
+    "groups": "pisirme ev isletme",
+    "photo": "b-0",
+    "intro": "Ev, bahçe ve işletme kullanımına yönelik mangal çeşitleri hakkında bilgi alın.",
+    "items": [
+      [
+        "Kömürlü mangallar",
+        "Boyut ve kullanım alanına göre seçenekleri sorun."
+      ],
+      [
+        "Doğalgazlı mangallar",
+        "Ürün uygunluğu ve teknik özellikler hakkında bilgi alın."
+      ]
+    ],
+    "tip": "Kullanım alanınızı, tercih ettiğiniz yakıt türünü ve boyut ihtiyacınızı yazın.",
+    "service": false
+  },
+  {
+    "slug": "ocaklar",
+    "name": "Ocaklar",
+    "short": "ocak",
+    "desc": "Ev ve işletmelere yönelik ocak seçenekleri.",
+    "groups": "pisirme ev isletme",
+    "photo": "b-1",
+    "intro": "Pişirme ihtiyacınıza uygun ocak modelleri ve güncel ürün seçenekleri için bize danışın.",
+    "items": [
+      [
+        "Ocak çeşitleri",
+        "Kullanım alanınıza ve boyut ihtiyacınıza göre modelleri sorun."
+      ],
+      [
+        "İşletme tipi ocaklar",
+        "Profesyonel mutfak ihtiyacına göre ölçü ve kapasite bilgisi alın."
+      ]
+    ],
+    "tip": "Kullanım yerinizi, yakıt türü tercihinizi ve yaklaşık ölçüleri paylaşın.",
+    "service": false
+  },
+  {
+    "slug": "elektrikli-izgaralar",
+    "name": "Elektrikli Izgaralar",
+    "short": "elektrikli ızgara",
+    "desc": "Ev ve iş yerleri için ızgara seçenekleri.",
+    "groups": "pisirme ev isletme",
+    "photo": "b-2",
+    "intro": "Elektrikli ızgara çeşitleri için kullanım ihtiyacınıza uygun seçenekleri değerlendirelim.",
+    "items": [
+      [
+        "Elektrikli ızgaralar",
+        "Ölçü, model ve pişirme yüzeyi seçeneklerini sorun."
+      ],
+      [
+        "İşletme tipi ızgaralar",
+        "Günlük hazırlık yoğunluğuna göre seçenekler hakkında bilgi alın."
+      ]
+    ],
+    "tip": "Kullanım yerini, günlük hazırlık miktarını ve istediğiniz pişirme yüzeyi ölçüsünü iletin.",
+    "service": false
+  },
+  {
+    "slug": "endustriyel-mutfak-ekipmanlari",
+    "name": "Endüstriyel Mutfak Ekipmanları",
+    "short": "Endüstriyel mutfak ekipmanı",
+    "desc": "Kafe, lokanta, çay ocağı ve profesyonel mutfak ihtiyaçları.",
+    "groups": "pisirme isletme",
+    "intro": "Kafe, lokanta ve çay ocaklarına ekipman satışı ve teknik servis desteği veriyoruz. Birden çok ürün için toplu teklif isteyebilirsiniz.",
+    "items": [
+      [
+        "Profesyonel pişirme ekipmanları",
+        "İhtiyacınıza uygun ürün grubu, ölçü ve kapasite seçeneklerini birlikte değerlendirelim."
+      ],
+      [
+        "Çay ocağı ekipmanları",
+        "Çay kazanı, otomat ve servis ihtiyaçları."
+      ],
+      [
+        "Profesyonel ızgara ve tost makineleri",
+        "İşletmenizin kullanım yoğunluğuna göre seçenekleri sorun."
+      ],
+      [
+        "Gıda hazırlama makineleri",
+        "Kıyma, salça ve hamur hazırlama ihtiyaçları için destek alın."
+      ]
+    ],
+    "tip": "İşletme türünüz, günlük üretim yoğunluğunuz, tezgâh ölçünüz ve adet ihtiyacınızla bize ulaşın.",
+    "photo": "b-3",
+    "service": true
+  },
+  {
+    "slug": "duduklu-tencere-tamiri",
+    "name": "Düdüklü Tencereler",
+    "short": "Düdüklü tencere",
+    "desc": "Düdüklü tencereler, lastik, kapak ve sibop.",
+    "groups": "mutfak ev",
+    "intro": "Yeni bir düdüklü tencere seçebilir veya mevcut tencerenizin kapağı, lastiği ve sibobu için destek alabilirsiniz.",
+    "items": [
+      [
+        "Düdüklü tencereler",
+        "Kapasite ve model seçeneklerinin güncel durumunu sorun."
+      ],
+      [
+        "Düdüklü tencere kapakları",
+        "Model uyumluluğuna göre parça temini veya onarım hakkında bilgi alın."
+      ],
+      [
+        "Lastik ve conta",
+        "Tencerenizin marka, model ve ölçüsüne uygun parça için bize yazın."
+      ],
+      [
+        "Sibop ve emniyet parçaları",
+        "Marka/model bilgisiyle tamir ve parça uygunluğunu kontrol edelim."
+      ]
+    ],
+    "tip": "Düdüklü tencere güvenlik açısından hassastır; kapağın ve model etiketinin fotoğrafını ileterek uygun parça ve servis desteğini sorun.",
+    "photo": "old-1",
+    "service": true
+  },
+  {
+    "slug": "celik-tencereler",
+    "name": "Çelik Tencereler",
+    "short": "çelik tencere",
+    "desc": "Çelik tencere ve pişirme gereçleri.",
+    "groups": "mutfak ev isletme",
+    "photo": "b-4",
+    "intro": "Çelik tencere çeşitleri, boyutlar ve yedek kulp seçenekleri hakkında bize ulaşabilirsiniz.",
+    "items": [
+      [
+        "Çelik tencereler",
+        "Kapasite ve boyut seçenekleri hakkında bilgi alın."
+      ],
+      [
+        "Tencere kapak ve kulpları",
+        "Mevcut ürününüz için uygun parçayı sorun."
+      ]
+    ],
+    "tip": "Aradığınız boyutu veya tencerenin marka/modelini ve fotoğrafını paylaşın.",
+    "service": true
+  },
+  {
+    "slug": "caydanliklar",
+    "name": "Çaydanlıklar",
+    "short": "çaydanlık",
+    "desc": "Çaydanlık çeşitleri, bakım ve kulp temini.",
+    "groups": "cay mutfak ev",
+    "photo": "b-5",
+    "intro": "Çaydanlık satışı, bakım ve uygun parça için bize ulaşın.",
+    "items": [
+      [
+        "Çaydanlık çeşitleri",
+        "Ev veya işletme kullanımı için ölçü ve model seçenekleri."
+      ],
+      [
+        "Çaydanlık bakımı ve tamiri",
+        "Mevcut ürününüzün fotoğrafıyla bakım veya tamir desteğini sorun."
+      ],
+      [
+        "Çaydanlık kulpları",
+        "Marka/modeline göre uygun kulp ve parça hakkında bilgi alın."
+      ]
+    ],
+    "tip": "Aradığınız litre/ölçü bilgisini ya da mevcut ürünün fotoğrafını gönderin.",
+    "service": true
+  },
+  {
+    "slug": "kucuk-ev-aletleri",
+    "name": "Küçük Ev Aletleri",
+    "short": "küçük ev aleti",
+    "desc": "Su ısıtıcıları ve diğer küçük ev aletleri.",
+    "groups": "mutfak ev",
+    "photo": "b-6",
+    "intro": "Elektrikli su ısıtıcıları ve küçük ev aletleri için güncel ürün ve servis bilgisi alın.",
+    "items": [
+      [
+        "Elektrikli su ısıtıcıları",
+        "Kapasite ve model seçeneklerini sorun."
+      ],
+      [
+        "Küçük ev aletleri",
+        "İhtiyaç duyduğunuz ürünün güncel durumunu öğrenin."
+      ],
+      [
+        "Küçük ev aleti servisi",
+        "Marka ve model bilgisiyle arıza tespiti için bize ulaşın."
+      ]
+    ],
+    "tip": "Ürünün adını, mevcut cihazınız varsa marka ve modelini yazın.",
+    "service": true
+  },
+  {
+    "slug": "bicak-ve-satirlar",
+    "name": "Bıçak ve Satırlar",
+    "short": "mutfak bıçağı veya satır",
+    "desc": "Günlük mutfak ve gıda hazırlama gereçleri.",
+    "groups": "mutfak hazirlama ev isletme",
+    "photo": "b-7",
+    "intro": "Mutfakta yemek hazırlama ve gıda işleme için bıçak ve satır çeşitleri hakkında bilgi alın.",
+    "items": [
+      [
+        "Mutfak bıçakları",
+        "Mutfak kullanımına uygun boyut ve çeşitleri sorun."
+      ],
+      [
+        "Mutfak satırları",
+        "Gıda hazırlama ihtiyacınıza uygun seçenekleri sorun."
+      ]
+    ],
+    "tip": "Kullanım amacınızı ve aradığınız boyut veya ürün tipini belirtin.",
+    "service": false
+  },
+  {
+    "slug": "yedek-parca",
+    "name": "Yedek Parça ve Aksesuarlar",
+    "short": "Yedek parça",
+    "desc": "Musluk, lastik, sibop, kulp ve uygun parçalar.",
+    "groups": "parca",
+    "intro": "Çay kazanı musluğundan tencere kulpuna kadar aradığınız parçanın modelinize uygunluğunu kontrol edelim. Türkiye geneline kargo seçeneğini sorun.",
+    "items": [
+      [
+        "Çay kazanı muslukları",
+        "Model ve bağlantı ölçüleri üzerinden uygun parçayı araştıralım."
+      ],
+      [
+        "Düdüklü tencere lastikleri",
+        "Marka, model ve ölçüye göre uygunluk kontrolü."
+      ],
+      [
+        "Tencere ve çaydanlık kulpları",
+        "Mevcut parçanın fotoğrafını ve marka/modelini paylaşın."
+      ],
+      [
+        "Sibop ve diğer parçalar",
+        "Emniyet parçaları için model uyumluluğunu serviste değerlendirelim."
+      ]
+    ],
+    "tip": "Aradığınız parçanın fotoğrafını, cihazın marka/modelini ve varsa ölçüsünü WhatsApp’tan gönderin.",
+    "photo": "old-7",
+    "service": true
+  }
+]
